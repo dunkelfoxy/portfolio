@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="shortcut icon" type="image/png" href="img/logo.svg">
+    <link rel="stylesheet" href="nabbar.css">
+    <link rel="stylesheet" href="page_projet.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+          rel="stylesheet">
+
+</head>
+<body>
+<!-------------------------------------------- navbar commune ------------>
+
+<nav class="navbar">
+
+    <div class="nav-container">
+
+        <a href="home.html">
+
+            <div class="logo">
+                <img src="img/logo.svg" alt="logo">
+                <div class="mp">
+                    <span class="MonPrenom">MARIIA</span>
+                    <span class="MonNom">PATRATII</span>
+                </div>
+            </div>
+
+        </a>
+
+        <div class="menu-burger">
+            <span class="line line1"></span>
+            <span class="line line2"></span>
+            <span class="line line3"></span>
+        </div>
+
+        <div class="menu-container">
+
+            <div class="inner">
+
+                <ul class="menu">
+
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about_me.html">À propos de moi</a></li>
+                    <li><a href="mon_portfolio.html">Mon Portfolio</a></li>
+                    <li><a href="mailto:mariia.patratii@etu.univ-grenoble-alpes.fr">
+                        <button> Сontactez-moi</button>
+                    </a></li>
+
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<script src="main.js"></script>
+<!-------------------------------------------- navbar fin ------------>
+<img src="img/Project4_Banner.png" alt="background image" class="relative_bg">
+<main>
+
+
+    <div class="title">Atlas</div>
+
+    <!-----------------------------------------------projet------------------------->
+
+    <section class="projet">
+
+        <div class="site_screen">
+            <img src="img/Project4_Image_screens.png" alt="">
+
+        </div>
+
+
+        <article>
+            <h1></h1>
+            <h2>Migration d’application Atlas </h2>
+            <p>
+                Atlas est le back-office de gestion à destination des mutuelles et organismes de prévoyance, développé
+                par PWA. Il permet la gestion des contrats d’assurance individuelle et collective. Atlas compte environ
+                1000 - 1500 d’utilisateurs au quotidien.
+            </p>
+            <p>
+                Il remplace progressivement Atlantis, logiciel historique en production depuis plus de 25 ans. Atlas
+                n’est pas qu’une réécriture d’Atlantis : au moins la moitié de ses fonctionnalités sont des
+                développements spécifiques sans équivalent dans l'ancien système.
+            </p>
+
+
+        </article>
+
+
+        <div class="projet_img"><img src="img/Title_projet.svg" alt=""></div>
+
+    </section>
+
+    <!-----------------------------------------------projet--fin-------------------->
+
+
+    <!-----------------------------------------------travail groupe------------------------->
+    <section class="travail_groupe">
+
+        <article>
+            <h3>travail en equipe</h3>
+            <h4>Migration d’application Atlas </h4>
+            <p>
+                Les objectifs autour de la migration sont les suivants : avoir les sources sécurisées, abandonner le
+                framework déprécié Angular JS, faciliter des évolutions futures, assurer la maintenance. Il s’agit de la
+                migration de l’application de gestion Atlas, de la stack AngularJS/Bootstrap vers Next.js/Tailwind. Il y
+                a plus de 150 écrans à migrer.
+                <br><br>
+                Dans un premier temps, les nouveaux écrans ont été conçus sur Figma, en partant d'une analyse
+                approfondie des interfaces existantes. Quelques écrans ont été migrés par les développeurs pour tester
+                le terrain. Ensuite, l'équipe de développement a organisé des réunions avec l'expert en UI/UX Design. Ce
+                dernier a réalisé une analyse ergonomique complète de l'ancien frontend, ainsi que des nouveaux écrans
+                de test. Sur cette base, des ajustements ont été proposés.
+                <br><br>
+
+                Puis, l'équipe a commencé à développer des composants Next.js, liés aux styles, pour garantir une
+                interface cohérente sur l'ensemble des futurs écrans. Le travail est organisé via GitLab. Chaque
+                développeur travaille sur sa propre branche. Une fois l'écran terminé, une merge request est créée. Un
+                autre développeur effectue alors une revue de code. Cette méthode permet de s'assurer que le code
+                fonctionne correctement, d'éviter les failles et de garantir la maintenabilité. Une fois la merge
+                request validée, l'écran est intégré à la branche principale. Et le cycle recommence. Actuellement,
+                l'équipe a déjà migré une partie des écrans.
+                <br><br>
+
+
+            </p>
+
+        </article>
+
+        <article>
+
+            <div>
+                <img src="img/Project4_Work.png" alt="">
+            </div>
+
+            <span>Compétances & outils </span>
+            <ul>
+                <li> Développement Frontend : Next.JS</li>
+                <li> Développement Backend : Java</li>
+                <li> Ergonomie</li>
+                <li> Tailwind</li>
+                <li> Analyse du code</li>
+                <li> Optimisation</li>
+                <li> Angular JS</li>
+                <li> GitLab</li>
+            </ul>
+
+        </article>
+
+        <div class="en_equipe_img"><img src="img/Title_EnEquipe.svg" alt=""></div>
+
+
+    </section>
+    <!-----------------------------------------------travail groupe--fin-------------------->
+
+
+    <!------------------------------------------------mon travail------------------------>
+    <section class="mon_travail">
+
+        <h5>mon travail dans l’equipe</h5>
+
+        <div class="colone1">
+
+            <div>
+        <span>
+Développement
+        </span>
+                <p>
+                    Pendant mon stage de deuxième année en BUT Informatique chez PWA, j'ai eu l’opportunité de
+                    participer à ce projet de migration. Concrètement, j'ai travaillé sur plusieurs écrans de
+                    l'application : la "Gestion des personnes temporaires", les "Tableaux de bord des flux DSN" et le
+                    "Compte prestation Almerys".
+                    Comme l'application était assez complexe, mes collègues ont commencé par me présenter son
+                    architecture. Ils m'ont montré un écran existant en AngularJS et sa version déjà migrée en Next.js
+                    pour que je comprenne la logique du projet. J'ai travaillé en équipe et participé aux revues de
+                    code. Après chaque merge request, ils relisaient mon travail et me faisaient des retours via Teams.
+                    J'ai vite compris qu'un code fonctionnel ne suffit pas : il doit aussi être maintenable, lisible et
+                    conçu pour éviter les failles potentielles.
+                    Pour l'écran "Gestion des personnes temporaires", j'ai passé environ trois semaines à le développer,
+                    puis une semaine supplémentaire à corriger et améliorer les choses après avoir soumis la merge
+                    request. Les deux autres écrans m'ont pris à peu près une semaine chacun. Mon travail, c'était de
+                    réécrire les interfaces avec Next.js et Tailwind, en veillant à ne rien perdre des fonctionnalités
+                    existantes. J'ai aussi réglé quelques bugs liés aux web services, notamment des problèmes de mise à
+                    jour des données des personnes, que j'ai corrigés dans le backend Java. Et en plus, j'ai amélioré
+                    l'ergonomie en intégrant un composant de recherche créé par un collègue, que j'ai adapté pour qu'il
+                    préremplisse automatiquement certains champs avec les infos de la personne temporaire.
+                    J'ai eu quelques difficultés, comme repérer les bons DTO ou comprendre pourquoi certains paramètres
+                    envoyés aux web services n'étaient pas les bons. Mais cela m'a vraiment aidé à développer mon sens
+                    de l'analyse et ma capacité à résoudre des problèmes. J'ai aussi compris l'importance de réutiliser
+                    les composants Next.js, de respecter les conventions de nommage, de valider les types, de documenter
+                    et d'organiser le code pour que le travail d'équipe soit plus fluide.
+
+                </p>
+            </div>
+
+        </div>
+
+        <div class="colone2">
+
+            <div>
+                <br>
+                <br>
+                <br>
+                <span> Remerciements</span>
+
+                <p>Je tiens à remercier chaleureusement l’entreprise PWA pour ce stage, notamment la direction
+                    représentée par Monsieur Nicolas Winter, Madame Valerie Hunot et Monsieur Thomas Boulanger.
+                    Je remercie mon tuteur de stage, Monsieur Carl Vincent et mon tuteur entreprise, Monsieur William
+                    Evrard, qui m'ont guidé durant mon stage.
+                    Je remercie également mes collègues de l'équipe de développement pour l'accompagnement et les
+                    précieux conseils, notamment Monsieur Thomas Le Scolan, Monsieur Ilyas Zahaf-Kradra, Monsieur Thomas
+                    Duplessis et Monsieur Serge Caranzan.
+                </p>
+
+                <a href="mon_portfolio.html">
+                    <button>Retour</button>
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="contact">
+
+            <div>
+                <span>contactez-moi</span>
+                <p>N’hésitez pas à me contacter, je serais ravi d’échanger avec vous
+                    et d’en savoir plus.</p>
+            </div>
+
+            <div>
+                <div class="logo_c">
+                    <img src="img/logo1.svg" alt="logo">
+                    <div class="mp">
+                        <span class="MonPrenom">MARIIA</span>
+                        <span class="MonNom">PATRATII</span>
+                    </div>
+                </div>
+
+                <a href="mailto:mariia.patratii@etu.univ-grenoble-alpes.fr">
+                    <button> Сontactez-moi</button>
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+    <!------------------------------------------------mon travail--fin---------------------->
+
+
+</main>
+
+
+<!----------------------------------------------footer-------------------->
+<footer>
+
+    <div class="logo_f">
+        <img src="img/logo.svg" alt="logo">
+        <div class="mp">
+            <span class="MonPrenom">MARIIA</span>
+            <span class="MonNom">PATRATII</span>
+        </div>
+    </div>
+
+    <p>
+        Mariia Patratii est basée à Grenoble, en France, elle est l'étudiante de l'IUT2 Grenoble, informatique. Vous
+        pouvez la contacter à l'adresse suivante :
+    </p>
+
+    <marquee class="mail" behavior="scroll" direction="left">mariia.patratii@etu.univ-grenoble-alpes.fr •
+        mariia.patratii@etu.univ-grenoble-alpes.fr • mariia.patratii@etu.univ-grenoble-alpes.fr
+    </marquee>
+
+    <div class="links">
+        <span>© 2026. MARIIA PATRATII</span>
+        <span>mariia.patratii@etu.univ-grenoble-alpes.fr</span>
+    </div>
+
+</footer>
+
+
+</body>
+</html>
